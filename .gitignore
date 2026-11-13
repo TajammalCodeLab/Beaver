@@ -152,3 +152,4 @@ xcuserdata
 
 # Xcode-generated local package state
 .swiftpm/
+node_modules
